@@ -39,26 +39,30 @@ Drive F is chosen as it allows you to configure an SSD drive letter dedicated to
 
 With the above dev kit folder created, you can proceed to perform the following tasks:
 
-Compiling Guru-MapEditor.exe (found in the root GameGuruGIT\GameGuru folder):
-* Open GameGuru.sln via Visual Studio (from GameGuruGIT\GameGuru Core folder)
+Compiling Guru-MapEditor.exe (found in the root GameGuruRepo\GameGuru folder):
+* Open GameGuru.sln via Visual Studio (from GameGuruRepo\GameGuru Core folder)
 * Ensure the RELEASE profile is selected in Solution Configurations
 * Right-click Guru-MapEditor and select REBUILD
 * All associated LIBs will be compiled, then the Guru-MapEditor.exe will be compiled and created
-* Compiling Guru-Lightmapper.exe (found in the root GameGuruGIT\GameGuru folder)
 
-Open GameGuru.sln via Visual Studio (from GameGuruGIT\GameGuru Core folder):
+Compiling Guru-Lightmapper.exe (found in the root GameGuruRepo\GameGuru folder):
+* Open GameGuru.sln via Visual Studio (from GameGuruRepo\GameGuru Core folder)
 * Ensure the RELEASE profile is selected in Solution Configurations
 * Right-click Guru-Lightmapper and select REBUILD
 * All associated LIBs will be compiled, then the Guru-Lightmapper.exe will be compiled and created
-* Compiling GameGuru.exe (found in the root GameGuruGIT\GameGuru folder)
+* Compiling GameGuru.exe (found in the root GameGuruRepo\GameGuru folder)
 
-Open GameGuru IDE.sln via Visual Studio (from GameGuruGIT\GameGuru IDE folder):
+Open GameGuru IDE.sln via Visual Studio (from GameGuruRepo\GameGuru IDE folder):
 * Ensure the RELEASE profile is selected in Solution Configurations
 * Right-click GameGuru and select REBUILD
 * The IDE element GameGuru.exe will be created in the root folder (as above)
 
-Testing the GameGuru Dev Build (found in the root GameGuruGIT\GameGuru folder):
+Testing the GameGuru Dev Build (found in the root GameGuruRepo\GameGuru folder):
 * Double-click GameGuru.exe in the root folder and wait for the IDE to finish booting
 * Drop in any static entity from the library then press Test Game
 * When in Test Game, press F2 to cause the lightmapping process to start
 * If the entity has been lightmapped, the main software executables are functioning normally
+
+**Reporting Issues**
+
+This repository is very new and there will be many issues to resolve before it runs smoothly. Please report issues directly to Lee at lee@thegamecreators.com (while this notice is in effect) so we can resolve them quickly.
