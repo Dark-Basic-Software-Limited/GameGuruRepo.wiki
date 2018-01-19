@@ -63,6 +63,14 @@ Testing the GameGuru Dev Build (found in the root GameGuruRepo\GameGuru folder):
 * When in Test Game, press F2 to cause the lightmapping process to start
 * If the entity has been lightmapped, the main software executables are functioning normally
 
+**More Media**
+
+For existing GameGuru users, you will notice that the repository is lacking most of the entities from the library. To restore them, simply copy them from your Steam installation. For freelancers, make sure you don't check these files into the repository unless they have been fixed or improved.  The cleanest option is to create a copy of the GameGuru folder outside of the repository local copy for media and level testing.
+
+**Permitted Usage**
+
+It should be made clear that this is NOT an open source project and all material is copyright The Game Creators, and any work submitted to the repository is automatically given over to TGC to use for any purpose and all I.P and copyright transferred over to TGC. You may use this repository to help improve GameGuru, to work on freelance contracts from TGC and also to modify and improve GameGuru for your own game. It is expressly forbidden to use this source code to create any kind of maker product (i.e. game maker, app maker, level maker). If there are any doubts about the usage rights, you can contact us directly at lee@thegamecreators.com
+
 **Reporting Issues**
 
 This repository is very new and there will be many issues to resolve before it runs smoothly. Please report issues directly to Lee at lee@thegamecreators.com (while this notice is in effect) so we can resolve them quickly.
