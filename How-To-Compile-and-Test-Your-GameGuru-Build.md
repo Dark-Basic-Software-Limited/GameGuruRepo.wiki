@@ -39,9 +39,9 @@ Drive F is chosen as it allows you to configure an SSD drive letter dedicated to
 
 Before you proceed to compile, you need to make some manual changes to the files you checked out (to get around the issue of SourceTree hiding BIN, DEBUG and RELEASE folders). Navigate to the following folders and rename them by removing the '(renameinsteadofbuild)' portion of the folder name. This means you do not have to compile the LIBs manually:
 
-GameGuruRepo\GameGuru Core\SDK\DirectXTex\DirectXTex\Bin(renameinsteadofbuild)
-GameGuruRepo\GameGuru Core\SDK\DirectXTex\DirectXTex\Bin\Desktop_2015\Win32\Debug(renameinsteadofbuild)
-GameGuruRepo\GameGuru Core\SDK\DirectXTex\DirectXTex\Bin\Desktop_2015\Win32\Release(renameinsteadofbuild)
+`GameGuruRepo\GameGuru Core\SDK\DirectXTex\DirectXTex\Bin(renameinsteadofbuild)`
+`GameGuruRepo\GameGuru Core\SDK\DirectXTex\DirectXTex\Bin\Desktop_2015\Win32\Debug(renameinsteadofbuild)`
+`GameGuruRepo\GameGuru Core\SDK\DirectXTex\DirectXTex\Bin\Desktop_2015\Win32\Release(renameinsteadofbuild)`
 
 With the above dev kit folder created, you can proceed to perform the following tasks:
 
