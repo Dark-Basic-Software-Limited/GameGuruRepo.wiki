@@ -1,1 +1,1 @@
-Welcome to the GameGuruRepo wiki!
+Welcome to the GameGuru Repository Wiki section, you will find a collection of guides on the right. If you require more advice, please do contact us directly at lee@thegamecreators.com and we will endeavour to improve the existing Wiki guides and create new ones as required.
