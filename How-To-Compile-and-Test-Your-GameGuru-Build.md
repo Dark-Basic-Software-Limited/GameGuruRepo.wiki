@@ -35,7 +35,7 @@ _Internal Docs_
 
 Drive F is chosen as it allows you to configure an SSD drive letter dedicated to fast compiling and allows projects that may contain absolute paths for debugging purposes to continue to work even if another user has not restored use of absolute paths back to relate.
 
-**Compiling and Testing**
+**Compiling and Testing Release Versions**
 
 Before you proceed to compile, you need to make some manual changes to the files you checked out (to get around the issue of SourceTree hiding BIN, DEBUG and RELEASE folders). Navigate to the following folders and rename them by removing the '(renameinsteadofbuild)' portion of the folder name. This means you do not have to compile the LIBs manually:
 
@@ -68,6 +68,27 @@ Testing the GameGuru Dev Build (found in the root GameGuruRepo\GameGuru folder):
 * Drop in any static entity from the library then press Test Game
 * When in Test Game, press F2 to cause the lightmapping process to start
 * If the entity has been lightmapped, the main software executables are functioning normally
+
+**Compiling for Debug Mode**
+
+Ensure you have successfully built all your RELEASE mode binaries first (GameGuru.exe, Guru-MapEditor.exe, Guru-Lightmapper.exe) to ensure all the release LIBS are built and also to confirm that everything up to this point has been set up correctly. Follow these steps to compile and step through GameGuru in debug mode:
+
+* Open GameGuru.sln via Visual Studio (from GameGuruRepo\GameGuru Core folder)
+* Ensure the DEBUG BUILD ALL profile is selected in Solution Configurations
+* Right-click Guru-MapEditor and select CLEAN, there should 30 cleaned projects reported
+* Right-click Guru-MapEditor and select REBUILD
+* All LIBs will be recompiled, you will notice GameGuruRepo\GameGuru Core\Lib folder is much larger
+* Notice the Guru-MapEditor.exe will be compiled and created, again a much larger file size
+
+Once you have successfully created the Guru-MapEditor.exe you can press F5 or select 'Start Debugging' from the Debug menu which will launch the GameGuru.exe binary which in turn will launch the Guru-MapEditor.exe. Because you are launching a different executable under F5 than the one you created the debug symbols for, you will need to 'attach' your debugging session to the Guru-MapEditor.exe that is now running in the background (though associated with GameGuru.exe).
+
+You can do this in one of two ways:
+
+1. You can find the WinMain function in DarkEXE.cpp and comment back in the MessageBox line, and the next time you run debug mode with F5, you will be presented with a message box. At this point, switch to Visual Studio, and go to the Debug Menu > Attach to process and then select the Guru-MapEditor.exe process listed in the dialog, and click OK. You have now associated your debug session with the correct project and any breakpoints you inserted into the project will now work.
+
+2. A better way is to automate this process and buy ENTRIAN (http://entrian.com/attach/download.html) which allows you to detect for the launching of a specific process name and automatically attach the debug process for you. It's something Visual Studio 2015 cannot do and is a huge timesaver if you spend a lot of time running and testing in debug mode!
+
+A great place to put your first break-point for actual GameGuru debugging is in the function called 'common_init' inside the file called Common.cpp. This breakpoint skips the mundane setting up of the engine (primarily based on the old Dark Basic Pro game engine) and gets you to what was the first line of DBP code (before we converted everything to C++). For old-school DBPro coders, you may find many of the command names strangely and comfortably familiar.
 
 **More Media**
 
