@@ -90,11 +90,7 @@ You can do this in one of two ways:
 
 A great place to put your first break-point for actual GameGuru debugging is in the function called 'common_init' inside the file called Common.cpp. This breakpoint skips the mundane setting up of the engine (primarily based on the old Dark Basic Pro game engine) and gets you to what was the first line of DBP code (before we converted everything to C++). For old-school DBPro coders, you may find many of the command names strangely and comfortably familiar.
 
-It is also important when running debug (or release) that your StartUp project is set correctly. If it is not set up properly, you might experience an error such as this:
-
-![](https://forum.game-guru.com/attachment/18234)
-
-As you can see, the debugger is trying to run a LIB, which is simply not possible. To correct this, from your GameGuru Core solution (GameGuru.sln), right click on the Guru-MapEditor project on the left and select 'Set as Startup Project'. This will make the project title go Bold and when you next press the Debug button, it will execute the correct project.
+It is also important when running debug (or release) that your StartUp project is set correctly. If it is not set up properly, you might experience an error such as "Unable to start program...Animation.lib". As you can see, the debugger is trying to run a LIB, which is simply not possible. To correct this, from your GameGuru Core solution (GameGuru.sln), right click on the Guru-MapEditor project on the left and select 'Set as Startup Project'. This will make the project title go Bold and when you next press the Debug button, it will execute the correct project.
 
 **More Media**
 
