@@ -41,7 +41,7 @@ The Music System.pdf - A simple guide to using the dynamic music system built in
 
 Based on the original guide by Joel and, this guide is hosted on the Steam Guides for GameGuru and is a pretty exhaustive tour of the scripting system and how to use it.  You can find it using this [link](https://steamcommunity.com/sharedfiles/filedetails/?id=398177770). In addition to this guide, for information on specific LUA commands and what they do, the most up to date source is the global.lua file which you can find in the GameGuru installation under the folder 'GameGuru\Files\scriptbank'. This file contains all the master globals for the GameGuru system at the top, common functions in the middle and a complete list of internal commands at the bottom.
 
-# Additional Documentation by Category
+# Additional Help by Category
 
 ## Minimum and Recommended System Specifications
 
