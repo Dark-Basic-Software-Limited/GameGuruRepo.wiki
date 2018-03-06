@@ -71,3 +71,7 @@ Sound Card: DirectX Compatible Sound Card with latest drivers
 # More Help
 
 Of course, having exhausted the above help, you are always welcome to contact us directly through our Support system which you can find by clicking the green question mark that floats on the main GameGuru website.  We also actively respond to your questions posted via [Facebook](https://www.facebook.com/pcgameguru/) and [YouTube](https://www.youtube.com/channel/UC1q1e3Q9IKMk4nDlAGb_5Jg) if those are your preferred social channels, and as always we are eager to learn how we can help you more, so if you have any ideas please let us know.
+
+# Common Errors and Solutions
+
+*Runtime Error 3002 (loading_main)* - This will occur if you have included an entity in your level, and then saved a standalone executable containing this level, but the entity required more files than was copied over to the standalone. If you see this bug with stock media, report the entity that causes it, and in the meantime you can manually copy ALL the files associated with this entity to the standalone in the correct relative folder and this error no longer shows.
