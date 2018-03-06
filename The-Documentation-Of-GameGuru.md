@@ -4,6 +4,8 @@ GameGuru has a basic user manual built into the software and can be found by cli
 
 # Current GameGuru Help Resources
 
+## Twitch Broadcast Help
+
 We have created a series of Twitch broadcasts which covered a wide range of topics for GameGuru, and you can find them all here at [https://www.game-guru.com/live-streams](https://www.game-guru.com/live-streams). We've cherry-picked some of the more useful ones for you to try:
 
 * Broadcast #4: Using Character Creator in Game Guru ([https://www.youtube.com/watch?v=fYDnnMHko0k](https://www.youtube.com/watch?v=fYDnnMHko0k)) 
@@ -23,6 +25,21 @@ We have created a series of Twitch broadcasts which covered a wide range of topi
 * Broadcast #36 : Player And Entity Health Types ([https://www.youtube.com/watch?v=jJmjugyY0dY](https://www.youtube.com/watch?v=jJmjugyY0dY)) 
 * Broadcast #38 : A Closer Look At Editing ([https://www.youtube.com/watch?v=lOQOhuG51qg](https://www.youtube.com/watch?v=lOQOhuG51qg)) 
 * Broadcast #42 : Create a quest and quest giver level ([https://www.youtube.com/watch?v=JS4u5dhs14A](https://www.youtube.com/watch?v=JS4u5dhs14A)) 
+
+## Doc Files Help
+
+In addition to the video help, which becomes a little time consuming, we have some highly condensed documentation for the more advanced users who want to get very close to the engine. You will find these documents in the installation of GameGuru under the folder 'GameGuru\Docs'. Amongst them, you will find:
+
+Building Editor Guide.pdf - A guide to using the Building Editor (Builder) that creates simple structures
+How To Convert An Old Isaac Newton.txt - A quick step by step on how to convert old FPSC characters to GameGuru
+Importing models into GameGuru.docx - A guide written by an artist on how to import models manually
+Scripting With LUA.pdf - A simple introduction to getting started with LUA scripting for GameGuru
+Terrain Palette.pdf - A guide to the texture usage of the 16 slot terrain texture painter
+The Music System.pdf - A simple guide to using the dynamic music system built into GameGuru
+
+## Full LUA Scripting Steam Guide
+
+Based on the original guide by Joel and, this guide is hosted on the Steam Guides for GameGuru and is a pretty exhaustive tour of the scripting system and how to use it.  You can find it using this [link](https://steamcommunity.com/sharedfiles/filedetails/?id=398177770). In addition to this guide, for information on specific LUA commands and what they do, the most up to date source is the global.lua file which you can find in the GameGuru installation under the folder 'GameGuru\Files\scriptbank'. This file contains all the master globals for the GameGuru system at the top, common functions in the middle and a complete list of internal commands at the bottom.
 
 # Additional Documentation by Category
 
