@@ -84,7 +84,7 @@ A. Downloads are done from within GameGuru. Once you have purchased your items f
 **Q. I'm having problems uploading to the store, where can I find help?**
 A. Artists can find full details of the upload requirements in the [Store Seller Area](https://www.tgcstore.net/seller/signup).
 
-Q. I need more characters for my games, will you be making more?**
+**Q. I need more characters for my games, will you be making more?**
 A. GameGuru includes a full Character Creator. This allows easy creation of characters. Once they are made and saved you will find them in the entity library 'user\charactercreator' folder.
 
 **Q. I want to sell in the store, how do I do this?**
