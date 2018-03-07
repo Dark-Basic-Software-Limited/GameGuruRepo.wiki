@@ -101,7 +101,7 @@ A. Not at this time, you need to buy GameGuru from the GameGuru site at [https:/
 **Q. Who do I contact about multiple copies of GameGuru?**
 A. If you are interested in multiple orders or you are a reseller, retailer or digital distributor then please contact us on [resellerteam@thegamecreators.com](resellerteam@thegamecreators.com).
 
-Q. We are an educational body and would like to buy GameGuru?**
+**Q. We are an educational body and would like to buy GameGuru?**
 A. We offer an affordable site license solution for educational establishments. Contact us direct for full details here [sitelicencing@thegamecreators.com](sitelicencing@thegamecreators.com).
 
 ## Game Making
