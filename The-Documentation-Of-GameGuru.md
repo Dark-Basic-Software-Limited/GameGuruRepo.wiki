@@ -81,82 +81,82 @@ We sometimes get a question through our support system a few times, and on these
 **Q. I can't download model packs or models from the store?**
 A. Downloads are done from within GameGuru. Once you have purchased your items from the store (or want to download items you already own), follow these instructions. Open GameGuru, click File/Download Store Items. Log in if prompted. Click Download and the items and packs will be installed automatically. You will find the models inside the Purchased folder when you go to add a new entity.
 
-Q. I'm having problems uploading to the store, where can I find help?
+**Q. I'm having problems uploading to the store, where can I find help?**
 A. Artists can find full details of the upload requirements in the [Store Seller Area](https://www.tgcstore.net/seller/signup).
 
-Q. I need more characters for my games, will you be making more?
+Q. I need more characters for my games, will you be making more?**
 A. GameGuru includes a full Character Creator. This allows easy creation of characters. Once they are made and saved you will find them in the entity library 'user\charactercreator' folder.
 
-Q. I want to sell in the store, how do I do this?
+**Q. I want to sell in the store, how do I do this?**
 A. You can find all the details and requirements on becoming a Store artist in the [Store Seller Area](https://www.tgcstore.net/seller/signup).
 
-Q. I've purchased an item from the store and I'm having problems, who should I contact?
+**Q. I've purchased an item from the store and I'm having problems, who should I contact?**
 A. You can contact the [Asset Store Support System](https://www.tgcstore.net/contact).
 
 ## Ordering
 
-Q. Is there a demo or free version of GameGuru?
-A. Not at this time, you need to buy GameGuru from the TGC site [here](https://www.game-guru.com/tgc).
+**Q. Is there a demo or free version of GameGuru?**
+A. Not at this time, you need to buy GameGuru from the GameGuru site at [https://www.game-guru.com/order](https://www.game-guru.com/order).
 
-Q. Who do I contact about multiple copies of GameGuru?
+**Q. Who do I contact about multiple copies of GameGuru?**
 A. If you are interested in multiple orders or you are a reseller, retailer or digital distributor then please contact us on [resellerteam@thegamecreators.com](resellerteam@thegamecreators.com).
 
-Q. We are an educational body and would like to buy GameGuru?
+Q. We are an educational body and would like to buy GameGuru?**
 A. We offer an affordable site license solution for educational establishments. Contact us direct for full details here [sitelicencing@thegamecreators.com](sitelicencing@thegamecreators.com).
 
 ## Game Making
 
-Q. Could I make a zombie survival game?
+**Q. Could I make a zombie survival game?**
 A. You can make a basic one, sure! GameGuru comes with a big selection of Zombies ready to attack you in a game! We'll also be adding more packs and models to help you make the games of your dreams!
 
-Q. I see that GameGuru comes with a set of weapons, will you be offering more in the future?
+**Q. I see that GameGuru comes with a set of weapons, will you be offering more in the future?**
 A. Definitely! The initial six weapons represent the main types of projectile weapons (pistol, shotgun, uzi, rifle an RPG and an anti-player mine). We have grenades too. More weapons are available in the Asset Store and future Weapon DLCs are planned.
 
-Q. How large an outdoor map can I make in GameGuru?
+**Q. How large an outdoor map can I make in GameGuru?**
 A. You can create a map of about 768x768 meters in real-world measurements. In game units that would be 51200x51200 with a typical two-story building sized at 300x200, and characters standing about 80 units high.  You can also build upwards to over 760 meters!
 
-Q. I want to build many levels for my game, can I?
+**Q. I want to build many levels for my game, can I?**
 A. Yes, multiple levels are supported inside GameGuru. You link them together via the use of Win Zone markers. The marker holds the name of the next level to load. We will expand on this in future too.
 
-Q. How do I sell games I make in GameGuru?
+**Q. How do I sell games I make in GameGuru?**
 A. Simply use the save standalone game option found in the File menu. Select this and your game will be saved out so that it can be run by itself in EXE format. The folder the files are saved to is; Documents\GameGuru\My Games
 
 ## Feature Creep
 
-Q. I would like to suggest a feature, how can I do this?
+**Q. I would like to suggest a feature, how can I do this?**
 A. We are always interested in your suggestions. If there is a feature you would really like to see the best place to suggest it is on our GitHub issues tracker at [https://github.com/TheGameCreators/GameGuruRepo/issues](https://github.com/TheGameCreators/GameGuruRepo/issues). Before posting any suggestions, please check the existing items just in case someone else has already posted.
 
 ## GameGuru and Custom Media
 
-Q. I need help with making custom media for GameGuru?
+**Q. I need help with making custom media for GameGuru?**
 A. We have a very active forum with many excellent modelers willing to help out. You can find the forum here.
 Please read the guidelines and check the forum before posting in case your question has already been answered.
 
-Q. Which model formats does GameGuru support?
+**Q. Which model formats does GameGuru support?**
 A. Currently, GameGuru only supports .x and .dbo files. We also have basic support for importing static FBX files. For performance, all .x files are converted into the DBO format when the test game is created as these are the most compatible with the GameGuru engine. We may well add additional formats in the future and are investigating which would be of the most use to the end user.
 
-Q. I use 3D Max and want to convert my file for use in GameGuru?
+**Q. I use 3D Max and want to convert my file for use in GameGuru?**
 A. The latest and best way to get X files out of 3D MAX is by using Bond1's adapted kW Exporter. Download Links and Instruction can be found at [http://mjblosser.com/kw-x-port-for-3ds-max/](http://mjblosser.com/kw-x-port-for-3ds-max/)
 
 ## General
 
-Q. Can I develop games for Consoles or other Platforms?
+**Q. Can I develop games for Consoles or other Platforms?**
 A. For the moment we are focusing on being the Windows PC, version 7 and above. If you want to get into coding, we do have a cross-platform game development system called AppGameKit which you can find at [https://www.appgamekit.com/](https://www.appgamekit.com/).
 
-Q. I've read all the FAQ but still can't find the answer I need?
+**Q. I've read all the FAQ but still can't find the answer I need?**
 A. We try very hard to cover all questions, but as you can imagine, it is difficult to predict all of them. If you can't find the answer you're looking for we have a very friendly and active forum where users are often happy to help. You can find the forums here. If you still can't get the help you need, you can use the green question mark icon which shows on our main websites on the lower right of the screen.
 
-Q. I think I've found a bug, where do I report it?
+**Q. I think I've found a bug, where do I report it?**
 A. The best place to report it is the issues tracker on GitHub which you can find at [https://github.com/TheGameCreators/GameGuruRepo/issues](https://github.com/TheGameCreators/GameGuruRepo/issues). Before posting any bugs, please read the issues tracker bug entries just in case someone else has already posted.
 
 ## GameGuru Editor
 
-Q. What are the GameGuru shortcut keys?
+**Q. What are the GameGuru shortcut keys?**
 A. GameGuru has a number of shortcuts to make development easier and we will be adding more shortcuts as the product grows. You can access information on the current keys at any time during editing by pressing the F1 key in the editor.
 
 ## Steam
 
-Q. How can I locate where the game assets are installed?
+**Q. How can I locate where the game assets are installed?**
 A. Open the Steam client, Right click on GameGuru, Click Properties, A dialogue box will open, select the LOCAL FILES tab, Click BROWSE LOCAL FILES, You are then shown the root folder where GameGuru is installed to, The Files folder holds all the assets.
 
 # Common Errors and Solutions
