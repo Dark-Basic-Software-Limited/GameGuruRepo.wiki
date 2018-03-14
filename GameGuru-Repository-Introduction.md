@@ -13,3 +13,7 @@ At any time you can review current issues, report new ones and for moderators an
 ## Community Collaboration
 
 The very best aspect of our repository access is that we can now outsource the work required on the engine to pretty much anyone who wants to get involved, either for free or for a boon. Instead of subjecting a single overworked individual to the task of writing an entire graphics and game engine, UI, documentation, support, and testing, this great task can now be delegated across a range of collaborators and giving the development the acceleration it needs.
+
+## Permitted Usage (License)
+
+It should be made clear that this is NOT an open source project and all material is copyright The Game Creators, and any work submitted to the repository is automatically given over to TGC to use for any purpose and all I.P and copyright transferred over to TGC. You may use this repository to help improve GameGuru, to work on freelance contracts from TGC and also to modify and improve GameGuru for your own game. It is expressly forbidden to use this source code to create any kind of maker product (i.e. game maker, app maker, level maker). If there are any doubts about the usage rights, you can contact us directly at lee@thegamecreators.com
