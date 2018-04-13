@@ -28,3 +28,20 @@ When you are a collaborator, you will need WRITE permissions in order to be able
 > Pushing to https://github.com/TheGameCreators/GameGuruRepo.git
 
 To get WRITE permissions assigned to your collaborator status, contact lee@thegamecreators.com when you are ready to present your branch for inspection by the community and repository reviewers. It is highly recommended that you test your changes thoroughly to ensure they are clean and that your commit description specifically details the changes. Any commits that vaguely change code across the source code and have no specific purpose are unlikely to be accepted in the short-term which we slowly set up the system to best serve the stability and evolution of GameGuru.
+
+# Converting non-PBR to PBR Assets
+
+One of the larger tasks that will take some time to resolve is converting the massive collection of legacy non-PBR assets to proper PBR, which can be as simple as a small tweak and rename, to recreating a model and all its textures. In order to accelerate this process, both with stock media and store and community assets, here is some advice on how to convert your entities to use PBR while retaining backward compatibility with users who wish to keep using the old PBROVERRIDE=0 setting which defaults to the older DX9 level shaders and DNS (non-PBR) texture system.
+
+The first change is to copy and rename the following file convention types (the extension can be DDS or PNG):
+
+_D.dds to _color.dds
+_N.dds to _normal.dds
+_S.dds to _gloss.dds
+
+When you are finished, you should have all the original DNS textures plus three new textures as named above. Now create a new texture with the _metalness.dds naming convention and keep this texture black unless the texture has some reflective metal you wish to come through in the PBR render.
+
+Be aware the _normal.dds texture may need the green channel (-Y) inverting to produce the correct normal mapping effect when combined with your models' normals. Testing your PBR model after the full conversion is advised before confirming your new normal texture is correct.
+
+The next step is to make sure your _gloss.dds texture is a representation of roughness, not glossiness, so, therefore, a black color denotes shiny and a white color denotes rough. As this was copied directly from the specular, it may be correct, but it may also be too shiny or too rough. Make a judgement call and adjust the texture accordingly, and as reference metals and plastics are shiny (black), whereas brick, stone and wood are rough (white).
+
