@@ -43,5 +43,21 @@ When you are finished, you should have all the original DNS textures plus three 
 
 Be aware the _normal.dds texture may need the green channel (-Y) inverting to produce the correct normal mapping effect when combined with your models' normals. Testing your PBR model after the full conversion is advised before confirming your new normal texture is correct.
 
-The next step is to make sure your _gloss.dds texture is a representation of roughness, not glossiness, so, therefore, a black color denotes shiny and a white color denotes rough. As this was copied directly from the specular, it may be correct, but it may also be too shiny or too rough. Make a judgement call and adjust the texture accordingly, and as reference metals and plastics are shiny (black), whereas brick, stone and wood are rough (white).
+The next step is to make sure your _gloss.dds texture is a representation of roughness, not glossiness, so, therefore, a black color denotes shiny and a white color denotes rough. As this was copied directly from the specular, it may be correct, but it may also be too shiny or too rough. Make a judgment call and adjust the texture accordingly, and as reference metals and plastics are shiny (black), whereas brick, stone, and wood are rough (white).
 
+The final step once your textures are prepared is to open the FPE associated with the entity and edit two lines:
+
+textured      = yourtexture_D.dds   to   yourtexture_color.dds
+effect        = effectbank\reloaded\entity_basic.fx   to   effectbank\reloaded\apbr_basic.fx
+
+This is done so that the game engine knows to use the new PBR shader and new PBR texture set for the entity. For users with the PBROVERRIDE=0 set, these lines will revert to using the original DNS textures and legacy shaders. For most users, however, this change means the entity will be loaded in as a PBR entity and have the benefit of the new DX11 shaders.
+
+Once your FPE and new textures are saved alongside the other entity files, you can load GameGuru to test your conversion. As usual, drag and drop the entity into a blank level and run test game. When in test game press F11 twice, then use the numeric keys at the top [1] through [9] to view the different layers of the PBR rendering system. Using this handy debug method you can double check your albedo, normal, gloss, metalness and related lighting stages are as required.
+
+If you want to take the conversion a stage further, you can edit the textures you have so far created to pick out the materials represented in the textures, so for example nails, metal plates embedded inside a blank of wood could be painted into the gloss and metalness textures to bring those details out.
+
+A further enhancement is to use the Ambient Occlusion texture to paint in local shadows for small detail greases and dark areas that would otherwise be missed by the larger scale global lighting system. To create one, simply add a _ao.dds texture to the texture set and start with a fully white texture. This represents a surface with no shadows. From here you can paint into the white texture using the albedo and other model cues as a guide to add the micro shadows required. Some off the shelf 3D modelling and texturing software can generate these AO texture maps along with normals and other texture types as part of it's export process so worth researching more for the best possible conversion.
+
+As with most creative processes, the more time you spend on something the better it will turn out, but bear in mind some of the legacy entities are quite old now with low geometry resolution and small textures so it might be necessary to completely retexture models, but bear in mind if this option is chosen to retain the exact details and most importantly the exact shape of the entity model. When these entities are upgraded (converted) they are still used by projects currently in progress and end users might not like their buildings, objects and characters changing completely in the middle of their game development.
+
+If you have further questions on this process, email lee@thegamecreators.com and we will add additional information to this page as it happens. Best of luck on your journey into the cool world of PBR rendering!
