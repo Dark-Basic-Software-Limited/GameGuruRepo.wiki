@@ -162,3 +162,5 @@ A. Open the Steam client, Right click on GameGuru, Click Properties, A dialogue 
 # Common Errors and Solutions
 
 *Runtime Error 3002 (loading_main)* - This will occur if you have included an entity in your level, and then saved a standalone executable containing this level, but the entity required more files than was copied over to the standalone. If you see this bug with stock media, report the entity that causes it, and in the meantime you can manually copy ALL the files associated with this entity to the standalone in the correct relative folder and this error no longer shows.
+
+* Character Creator buttons not all on screen* - You could have your Windows Desktop settings configured 150% of the font size (that is recommended), by lowering it to 125% you may notice the character creator buttons will appear that were not seen before.
