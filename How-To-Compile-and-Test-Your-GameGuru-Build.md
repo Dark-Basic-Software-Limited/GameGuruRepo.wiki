@@ -5,15 +5,13 @@ GameGuru Dev Kit requires a Windows PC (7 or above) with a dedicated graphics ca
 In addition, the following free software is required:
 
 * Visual Studio Community Edition 2015
-* DirectX SDK (June 2010) Installed
-* Windows Kits 8.0, 8.1 and 10.0 SDK Installed
-* Autodesk FBX SDK 2016.1.2 Installed
+* Windows Kits 8.1 and 10.0 SDK Installed
 * SourceTree for GitHub Client (uses Git LFS) 
 * Ensure the above items have been installed on your system before you start the downloading of the repositories in the Installations section. 
 
 **Installation**
 
-From a fresh install of Windows (Windows 7 will need the latest service pack installed), you can proceed to set up the system for regular Steam gaming, which means installing the Steam client and downloading and running GameGuru, which will install some dependencies automatically (such as Win32 and DirectX runtime dependencies).  Once the above prerequisites have also been installed, you can proceed to clone this GitHub repository (use the F:\GameGuruRepo if possible):
+From a fresh install of Windows (Windows 7 (or 10) will need the latest service pack installed), you can proceed to set up the system for regular Steam gaming, which means installing the Steam client and downloading and running GameGuru, which will install some dependencies automatically (such as Win32 and DirectX runtime dependencies).  Once the above prerequisites have also been installed, you can proceed to clone this GitHub repository (use the F:\GameGuruRepo if possible):
 
 _GameGuruRepo = https://github.com/LeeBamberTGC/GameGuruRepo_
 
@@ -91,6 +89,14 @@ You can do this in one of two ways:
 A great place to put your first break-point for actual GameGuru debugging is in the function called 'common_init' inside the file called Common.cpp. This breakpoint skips the mundane setting up of the engine (primarily based on the old Dark Basic Pro game engine) and gets you to what was the first line of DBP code (before we converted everything to C++). For old-school DBPro coders, you may find many of the command names strangely and comfortably familiar.
 
 It is also important when running debug (or release) that your StartUp project is set correctly. If it is not set up properly, you might experience an error such as "Unable to start program...Animation.lib". As you can see, the debugger is trying to run a LIB, which is simply not possible. To correct this, from your GameGuru Core solution (GameGuru.sln), right click on the Guru-MapEditor project on the left and select 'Set as Startup Project'. This will make the project title go Bold and when you next press the Debug button, it will execute the correct project.
+
+**Compiling Notes**
+
+You may encounter some issues compiling from a fresh Windows installation, and some of these have been captured here to provide guidance should you encounter them.
+
+* If you find the compile is asking for the specific F:\TGCSHARED\GameGuru\GameGuru, this path is specified in the Guru-MapEditor project properties, under Linker > Debugging > Database file. Just delete this path and it will use the default location for VS compiles.
+
+* When attempting to run using F5 from the VS IDE, the Mapeditor component may run instead of the main GameGuru IDE. To resolve this, go to Guru-MapEditor project, and under properties, Debugging change the Release profile for the Command to "$(ProjectDir)..\..\GameGuru\GameGuru.exe" and the Working Directory to "$(ProjectDir)..\..\GameGuru\". This will launch the correct executable and assign the correct current working folder on debug launch. Remember to compile the lightmapper project and the IDE executable before attempting to compile and run the Release build of GameGuru.
 
 **More Media**
 
