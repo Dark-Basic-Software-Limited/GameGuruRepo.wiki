@@ -126,6 +126,8 @@ Below are the names of every FPE field, along with a description of its use and 
 "resetlimbmatrix"
 
 "reverseframes"
+//  0 ; Normal rendering
+//  1 ; Reverse the order in which the internal model meshes render (last limb renders first, etc)
 
 "fullbounds"
 
