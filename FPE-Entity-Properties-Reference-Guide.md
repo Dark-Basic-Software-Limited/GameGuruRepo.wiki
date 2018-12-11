@@ -6,25 +6,25 @@ The FPE file contains the entity properties required to describe what the entity
 
 Below are the names of every FPE field, along with a description of its use and any community contributed notes that will help you get the most out of these powerful entity settings.
 
-"desc" - name of entity
+"desc" // name of entity
 
-"aiinit" - NA
+"aiinit" // NA
 
-"aimain" - main script
+"aimain" // main script
 
-"aidestroy" - NA
+"aidestroy" // NA
 
-"aishoot" - NA
+"aishoot" // NA
 
-"soundset" - sound file name slot 0
+"soundset" // sound file name slot 0
 
-"soundset1" - sound file name slot 1
+"soundset1" // sound file name slot 1
 
-"soundset2" - sound file name slot 2
+"soundset2" // sound file name slot 2
 
-"soundset3" - sound file name slot 3
+"soundset3" // sound file name slot 3
 
-"soundset4" - sound file name slot 4
+"soundset4" // sound file name slot 4
 
 "usekey" 
 
