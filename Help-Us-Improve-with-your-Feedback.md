@@ -1,7 +1,7 @@
 # How You Can Help Us Improve Your Game Maker
 Since we started creating easy-to-use game makers way back in 1999, we quickly realized that this type of product is nothing without its community. Like any tool, it will sit idle until someone picks it up and starts making things. Nothing improves software quicker than an enthusiastic community!
 
-## DISCORD Channel
+## Discord Channel
 In most cases, it's not so much that the software cannot do it, and more about knowing where the buttons are and the best way to proceed. For this level of advice, we find our Discord Channel is the easiest and quickest way to get advice to get you started. Start a conversion now by visiting: [https://discord.gg/pSE8MTSx](https://discord.gg/pSE8MTSx)
 
 ## YouTube Live Broadcasts
